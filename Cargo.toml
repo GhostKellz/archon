@@ -28,7 +28,7 @@ tokio = { version = "1.40", features = ["rt-multi-thread", "macros", "signal", "
 hyper = { version = "1.4", features = ["http1", "http2", "server"] }
 axum = { version = "0.7", features = ["json"] }
 axum-server = { version = "0.8", features = ["tls-rustls"] }
-base64 = "0.22"
+base64 = "0.23"
 futures-util = "0.3"
 hickory-proto = { version = "0.26", features = ["serde"] }
 toml = "0.8"
